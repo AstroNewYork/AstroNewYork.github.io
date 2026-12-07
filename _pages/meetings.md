@@ -8,7 +8,7 @@ author_profile: true
 |**Fall 2026 ASNY Meeting (November 14, 2026)**|
 |---------------------------------------------|
 |*Union College*|
-|<a href="[https://sites.google.com/view/asnyfall2026/home]" target="_blank" rel="noopener noreferrer">Meeting Website</a>|
+|<a href="https://sites.google.com/view/asnyfall2026/home" target="_blank" rel="noopener noreferrer">Meeting Website</a>|
 
 |**Fall 2025 ASNY Meeting (October 25, 2025)**|
 |---------------------------------------------|
