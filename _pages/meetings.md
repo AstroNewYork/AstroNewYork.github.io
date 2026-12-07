@@ -5,6 +5,11 @@ author_profile: true
 
 ---
 
+|**Fall 2026 ASNY Meeting (November 14, 2026)**|
+|---------------------------------------------|
+|*Union College*|
+|Science Program|
+
 |**Fall 2025 ASNY Meeting (October 25, 2025)**|
 |---------------------------------------------|
 |*Skidmore College*|
